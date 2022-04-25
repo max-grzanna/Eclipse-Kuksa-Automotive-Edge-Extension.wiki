@@ -1,0 +1,1 @@
+Relevant information in regards of the technical development and functioning 
