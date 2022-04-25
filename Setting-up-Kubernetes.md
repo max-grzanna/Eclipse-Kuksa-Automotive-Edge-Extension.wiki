@@ -27,7 +27,7 @@ Set KUBECONFIG environment variable:
 `export KUBECONFIG=/etc/rancher/k3s/k3s.yaml`
 
 ## Install Helm
-Official Documentation: 
+Official Documentation for installation instructions: [Install Helm](https://helm.sh/docs/intro/install/)
 
 Install by script:
 ```bash
