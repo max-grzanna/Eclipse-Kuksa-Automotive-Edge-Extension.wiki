@@ -15,7 +15,14 @@ In order to install K3s within WSL, set systemd as the init system in WSL.
 4. Install K3s using the following command:  
 `sudo curl -sfL https://get.k3s.io | sh -`
 
-
 ## Set up on Linux based Systems
 1. Install K3s using the following command:  
 `sudo curl -sfL https://get.k3s.io | sh -`
+
+## Cluster Access
+To use command line tools like Helm or kubectl, a proper configuration of the kubeconfig file is needed.  
+
+
+Set KUBECONFIG environment variable:    
+`export KUBECONFIG=/etc/rancher/k3s/k3s.yaml`
+
