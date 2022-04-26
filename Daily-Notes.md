@@ -1,1 +1,1 @@
-* [https://github.com/max-grzanna/Eclipse-Kuksa-Automotive-Edge-Extension/wiki/Daily-26.04.2022](Daily 26.04.2022)
+* [Daily 26.04.22](https://github.com/max-grzanna/Eclipse-Kuksa-Automotive-Edge-Extension/wiki/Daily-26.04.2022)
