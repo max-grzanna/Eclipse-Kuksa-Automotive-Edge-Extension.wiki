@@ -13,6 +13,7 @@
 - needs hypervisor like virtualbox or hyperkit
 - not as close to the use case (IoT and edge computing)
 - used it a while ago - easy setup 
+- helm support out of the box
 
 ## K3s
 
