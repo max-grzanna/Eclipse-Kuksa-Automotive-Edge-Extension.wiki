@@ -1,0 +1,1 @@
+current state, closed issue "decide on and configure place documentation", agreed on protocol and next university meeting
