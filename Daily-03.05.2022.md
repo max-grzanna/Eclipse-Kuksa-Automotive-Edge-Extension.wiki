@@ -1,0 +1,1 @@
+current state, closed tickets (decide for kubernetes distribution and set it up, evaluate virtualization options), one code repository, error handling linked to the deployment of the Kuksa.cloud
