@@ -1,0 +1,1 @@
+current state, closed ticket "Deploy Kuksa.cloud in local kubernetes cluster", problem solving linked to the occurred error with the aforementioned ticket, question: where to establish the virtualization option
