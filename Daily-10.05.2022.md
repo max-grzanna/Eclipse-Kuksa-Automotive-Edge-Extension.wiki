@@ -1,0 +1,1 @@
+current state, virtualization option preferable established in WSL, cloud part finished for this sprint
