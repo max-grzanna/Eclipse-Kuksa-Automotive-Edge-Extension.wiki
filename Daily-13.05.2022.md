@@ -1,0 +1,1 @@
+current state, KVM is not running in WSL, decision: use VirtualBox and set up debian based distribution into which Kanto can be installed
