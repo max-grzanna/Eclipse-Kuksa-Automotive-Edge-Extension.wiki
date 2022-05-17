@@ -1,0 +1,1 @@
+current state, how to handle the change of the Ambassador component, Vagrant file for setting up debian vm and further proceeding
