@@ -1,0 +1,1 @@
+current state, continued scripting for setting up debian vm and lauchning Kanto inside of it, some problems with the set up of k3s occured, consultation with external developer planned to get an better overview of the Ambassador component
