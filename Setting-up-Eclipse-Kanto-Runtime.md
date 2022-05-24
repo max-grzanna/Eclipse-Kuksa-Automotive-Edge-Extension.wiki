@@ -2,16 +2,16 @@ For setting up the Kanto Runtime, we use [VirtualBox](https://www.virtualbox.org
 
 ## Installing VirtualBox
 ### On Windows
-1. Disable Hyper-V:
-`Disable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V-All` or manually:
-Control Panel --> Programs and Features --> Turn Windows Features on or off --> uncheck Hyper-V
-2. Install VirtualBox:
+1. Disable Hyper-V:  
+`Disable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V-All` or manually:  
+Control Panel --> Programs and Features --> Turn Windows Features on or off --> uncheck Hyper-V  
+2. Install VirtualBox:  
 Get the latest version of [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and install it
 
 ### On Linux
-1. Download and install VirtualBox using the following command:
-`sudo apt-get install virtualbox`
-2. Install the VirtualBox Extension Pack using the following command:
+1. Download and install VirtualBox using the following command:  
+`sudo apt-get install virtualbox`   
+2. Install the VirtualBox Extension Pack using the following command:  
 `sudo apt-get install virtualbox—ext–pack`
 
 ## Installing Vagrant
@@ -29,5 +29,5 @@ Download and install Vagrant from the [webpage](https://www.vagrantup.com/downlo
 6. Verify if Kanto is running by checking if it is displayed that the service are running (active)
 
 ## Shut Down the Runtime
-If you wish to shut down the runtime you can run the following command:
+If you wish to shut down the runtime you can run the following command:  
 `vagrant destroy`
