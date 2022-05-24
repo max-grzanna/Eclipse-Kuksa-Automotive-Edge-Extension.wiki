@@ -24,7 +24,7 @@ Download and install Vagrant from the [webpage](https://www.vagrantup.com/downlo
 2. Download the [Script](https://github.com/max-grzanna/Eclipse-Kuksa-Automotive-Edge-Extension/blob/main/kanto-runtime/install-kanto.sh) for automated installation of Kanto
 3. Create a directory and save both these files there
 4. Navigate to the created directory
-5. Set up a Kanto Runtime using following command:
+5. Set up a Kanto Runtime using following command:  
 `vagrant up`
 6. Verify if Kanto is running by checking if it is displayed that the service are running (active)
 
