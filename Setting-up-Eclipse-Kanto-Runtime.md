@@ -5,7 +5,8 @@ For setting up the Kanto Runtime, we use [VirtualBox](https://www.virtualbox.org
 1. Disable Hyper-V:  
 `Disable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V-All` or manually:  
 Control Panel --> Programs and Features --> Turn Windows Features on or off --> uncheck Hyper-V  
-2. Install VirtualBox:  
+2. Restart your PC
+3. Install VirtualBox:  
 Get the latest version of [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and install it
 
 ### On Linux
