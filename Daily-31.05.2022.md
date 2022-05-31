@@ -1,0 +1,1 @@
+current state, problems with setting up the vm occured (ssh, debian packages not found), Ambassador component almost exchanged, only Eclipse Hono might cause some problems, further organization discussed (time planning, documentation for the final presentation)
