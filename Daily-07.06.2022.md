@@ -1,0 +1,1 @@
+current state, allocation of the tasks, organization so that we can work in parallel, we decided to add a new item to the sprint which probably is needed as a basis for the other items
