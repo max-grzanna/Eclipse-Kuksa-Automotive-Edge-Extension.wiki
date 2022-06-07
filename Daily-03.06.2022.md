@@ -1,0 +1,1 @@
+current state, how to handle problems with the set up of the vm, closed last issues of the sprint and discussed their state, overview given for an external person involved in Kuksa, sprint end
