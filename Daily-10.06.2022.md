@@ -1,0 +1,1 @@
+current state, problems in fully understanding kanto and its functionality, tried some example application, informed about kanto, ditto and hono, planning on meeting an external who is involved in kanto
