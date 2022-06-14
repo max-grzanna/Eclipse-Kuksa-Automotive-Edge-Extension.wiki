@@ -1,0 +1,1 @@
+current state, we had a meeting with an external giving us insights in the functionality of the kanto architecture, restructuring of the items for this sprint, because of these insights, introduced some new tasks
