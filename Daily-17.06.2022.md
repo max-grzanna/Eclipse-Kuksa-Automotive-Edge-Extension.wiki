@@ -1,0 +1,1 @@
+current state, changed Vagrant file to build two vms: one for the kuksa cloud, one for kanto, set up Eclipse Hono, ready to use for the connection to Kanto, discussed the building of a kuksa.val kanto app
