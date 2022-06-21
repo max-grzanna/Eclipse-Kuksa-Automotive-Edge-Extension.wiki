@@ -1,0 +1,1 @@
+current state, external person joined who is involved in kanto, discussed the demo app, the architecture of kuksa.val and its current state, pointed out further actions to take
