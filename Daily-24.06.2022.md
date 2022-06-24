@@ -1,0 +1,1 @@
+current state, closed issues linked to the setup of the second vm, some problems with building kuksa.val image, solution idea: pull an already existing image and use it instead, we want to try to use a local registry inside the kanto vm
