@@ -1,0 +1,1 @@
+current state, build images with docker for kuksa.val, kuksa-gps-feeder and a new mobile app existing as part of a pull request, build local registry inside the kanto vm and pushed images to it, used kanto to orchestrate those images
