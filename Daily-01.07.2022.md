@@ -1,0 +1,1 @@
+current state, kanto shows the containers created by the images, tried to run them, but problems with the runtime occured, planning of project presentation, structure of the presentation
