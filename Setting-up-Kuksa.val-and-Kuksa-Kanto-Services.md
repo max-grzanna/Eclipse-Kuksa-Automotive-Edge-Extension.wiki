@@ -36,7 +36,7 @@ get recent version of Kuksa-dbc-feeder image (i.e.):
 * `docker build .`
 * exemplary image id: c47bb8c24ede
 
-get recent version of Kuksa-Kanto-App (i.e.):
+get recent version of Kuksa-Kanto-App image (i.e.):
 * login via authentication token: `gh auth login`
 * checkout pull request for Kuksa-Kanto-App: `gh pr checkout 284`
 * clone sub module ditto-clients-python: `cd kuksa.val/kuksa_apps/kanto && rmdir ditto-clients-python && git clone https://github.com/eclipse/ditto-clients-python.git`
