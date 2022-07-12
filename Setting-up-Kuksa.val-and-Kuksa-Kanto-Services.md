@@ -1,6 +1,6 @@
 ## Provisions
 
-* Set up the [Eclipse Kanto Runtim](https://github.com/max-grzanna/Eclipse-Kuksa-Automotive-Edge-Extension/wiki/Setting-up-Eclipse-Kanto-Runtime)
+* Set up the [Eclipse Kanto Runtime](https://github.com/max-grzanna/Eclipse-Kuksa-Automotive-Edge-Extension/wiki/Setting-up-Eclipse-Kanto-Runtime)
 * Installation of Python3 inclusive pip3
 * Installation of Docker 
 * Installation of Git
