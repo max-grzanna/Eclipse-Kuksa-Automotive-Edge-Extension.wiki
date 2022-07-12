@@ -64,6 +64,8 @@ get recent version of Kuksa-Kanto-App (i.e.):
 * `sudo kanto-cm start -n kuksa-dbc-feeder`
 * `sudo kanto-cm start -n kuksa-kanto`
 
+If the containers do not start because of a cgroup error, try: `sudo mkdir /sys/fs/cgroup/systemd && sudo mount -t cgroup -o none,name=systemd cgroup /sys/fs/cgroup/systemd`
+
 ## Verify that the containers are running
 
 * `sudo kanto-cm list`
