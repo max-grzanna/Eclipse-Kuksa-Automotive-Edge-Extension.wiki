@@ -1,0 +1,1 @@
+current state, we could solve the problem linked to the connection between kanto and the cloud back end, thereby we can pursue the setup with our own cloud back end, wrote documentation for the set up of kuksa.val and kuksa-kanto-services
