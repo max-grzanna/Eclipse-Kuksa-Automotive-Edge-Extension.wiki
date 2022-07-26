@@ -13,6 +13,7 @@ Edit the config.json in the kanto container-management:
 * `cd /etc/container-management`
 * `vim config.json`
 * add: "containers":{"insecure-registries":["localhost:5000"]}
+* `sudo systemctl restart container-management.service`
 
 ## Create Directories where container will be running
 
