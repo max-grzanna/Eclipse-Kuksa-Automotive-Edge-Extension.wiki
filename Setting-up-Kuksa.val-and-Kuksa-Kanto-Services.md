@@ -17,13 +17,13 @@ Edit the config.json in the kanto container-management:
 
 ## Create Directories where container will be running
 
-* `sudo mkdir kuksaval.config && sudo mkdir kuksa.gps.feeder.config && sudo mkdir kuksaval.config && sudo mkdir kuksa.dbc.feeder.config`
+* `sudo mkdir kuksaval.config && sudo mkdir kuksa.gps.feeder.config && sudo mkdir kuksa.kanto.config && sudo mkdir kuksa.dbc.feeder.config`
 
 ## Get Images of kuksa.val, kuksa-gps-feeder, kuksa-dbc-feeder and kuksa-kanto-app
 
 get recent version of Kuksa.val image (i.e.): 
 * `wget https://github.com/eclipse/kuksa.val/releases/download/0.2.1/kuksa-val-0.2.1-amd64.tar.xz`
-* `docker load < kuksa-gps-feeder-0.2.1-amd64.tar.xz`
+* `docker load < kuksa-val-0.2.1-amd64.tar.xz`
 * exemplary image id: 2d5652161267
 
 get recent version of Kuksa-gps-feeder image (i.e.): 
