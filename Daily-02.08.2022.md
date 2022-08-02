@@ -1,0 +1,1 @@
+current state, edited config of the kuksa kanto app so that it is more flexible, added some sample logs from the dbc feeder example, discussed further steps belonging to the presentation
