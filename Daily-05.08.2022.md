@@ -1,0 +1,1 @@
+current state, problem with the connector occurred, recent version of dbc feeder invokes problems, old version is still functioning, discussed functioning of the krafana dashboard
