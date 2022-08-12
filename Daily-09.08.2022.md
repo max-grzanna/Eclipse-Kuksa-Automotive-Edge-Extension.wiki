@@ -1,0 +1,1 @@
+current state, problem with the new version of the dbc feeder seems to be a unsolved one in the registry, we gonna try it on another machine to confirm it, idea evolved, that if it is not working, we go back to the old version of the feeder which is working
