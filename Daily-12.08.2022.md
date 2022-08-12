@@ -1,1 +1,1 @@
-current state, problem with dbc feeder occured also on other machine, thus we set up the old version of the dbc feeder and work with it, kanto-kuksa-app is not working so far, talked about some ideas for the structure of a dashboard
+current state, problem with dbc feeder occured also on other machine, thus we set up the old version of the dbc feeder and work with it, kanto-kuksa-app is not working so far, talked about the sequence flow of our end result
