@@ -40,7 +40,7 @@ get recent version of Kuksa-dbc-feeder image (i.e.):
 get recent version of Kuksa-Kanto-App image (i.e.):
 * login via authentication token: `gh auth login`
 * checkout pull request for Kuksa-Kanto-App: `gh pr checkout 284`
-* clone submodules (from project root): git submodule update --init
+* clone submodules (from project root): `git submodule update --init`
 * build image: `cd kuksa.val/kuksa_apps/kanto && docker build .`
 * exemplary image id: 7a41b23ec094
 
