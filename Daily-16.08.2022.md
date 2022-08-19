@@ -1,0 +1,1 @@
+current state, discussed the sketch of the demo application, set up with old dbc feeder is working as needed, some scripting for automatic setup done
