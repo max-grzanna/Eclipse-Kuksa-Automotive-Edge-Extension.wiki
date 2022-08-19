@@ -22,3 +22,5 @@
 * [Daily 05.08.22](https://github.com/max-grzanna/Eclipse-Kuksa-Automotive-Edge-Extension/wiki/Daily-05.08.2022)
 * [Daily 09.08.22](https://github.com/max-grzanna/Eclipse-Kuksa-Automotive-Edge-Extension/wiki/Daily-09.08.2022)
 * [Daily 12.08.22](https://github.com/max-grzanna/Eclipse-Kuksa-Automotive-Edge-Extension/wiki/Daily-12.08.2022)
+* [Daily 16.08.22](https://github.com/max-grzanna/Eclipse-Kuksa-Automotive-Edge-Extension/wiki/Daily-16.08.2022)
+* [Daily 19.08.22](https://github.com/max-grzanna/Eclipse-Kuksa-Automotive-Edge-Extension/wiki/Daily-19.08.2022)
