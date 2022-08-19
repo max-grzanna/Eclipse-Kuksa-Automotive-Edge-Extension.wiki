@@ -1,0 +1,1 @@
+current state, discussed when to meet for sprint planning and for the task allocation of the final presentation
