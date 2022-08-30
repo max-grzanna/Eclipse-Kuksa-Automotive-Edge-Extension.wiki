@@ -1,0 +1,1 @@
+current state, editing of the final presentation, ideas and task allocation, discussed use cases
