@@ -1,0 +1,1 @@
+current state, achieved the establishment of the connection between kuksa cloud and kanto, date for presentation editing
