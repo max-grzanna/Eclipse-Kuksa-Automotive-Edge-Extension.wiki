@@ -4,5 +4,4 @@ A can dumpfile is used as the data source. A virtual CAN interface is created an
 ![image](https://user-images.githubusercontent.com/65714030/184686826-d95a5676-f7f5-4641-aa1f-5b9ede7444e9.png)
 
 Communication Diagram: 
-![Sketch](https://user-images.githubusercontent.com/50780911/185958929-d24750fc-38ec-47db-8609-58612b80c1cc.PNG)
-
+![Sketch](https://user-images.githubusercontent.com/50780911/190965806-34464e39-b385-46aa-ba3d-8a5976244cdf.png)
